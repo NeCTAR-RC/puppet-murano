@@ -13,6 +13,11 @@
 #  in the main accordion navigation
 #  Defaults to 'undef'
 #
+# [*api_url*]
+#  (Optional) DEPRECATED: Use murano::keystone::auth to configure keystone::endpoint for Murano API instead
+#  API url for murano-dashboard
+#  Defaults to 'undef'
+#
 # [*repo_url*]
 #  (Optional) Application repository URL for murano-dashboard
 #  Defaults to 'undef'

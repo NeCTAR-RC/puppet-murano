@@ -13,6 +13,11 @@
 #  in the main accordion navigation
 #  Defaults to 'undef'
 #
+# [*api_url*]
+#  (Optional) DEPRECATED: Use murano::keystone::auth to configure keystone::endpoint for Murano API instead
+#  API url for murano-dashboard
+#  Defaults to 'undef'
+#
 # [*repo_url*]
 #  (Optional) Application repository URL for murano-dashboard
 #  Defaults to 'undef'
@@ -70,14 +75,6 @@ class murano::dashboard(
     ensure => $package_ensure,
     name   => $::murano::params::dashboard_package_name,
     tag    => ['openstack', 'murano-packages'],
-  }
-
-  concat { $::murano::params::local_settings_path: }
-
-  concat::fragment { 'original_config':
-    target => $::murano::params::local_settings_path,
-    source => $::murano::params::local_settings_path,
-    order  => 1,
   }
 
   concat::fragment { 'murano_dashboard_section':

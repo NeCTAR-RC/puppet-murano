@@ -56,10 +56,11 @@ class murano::dashboard(
   $repo_url              = undef,
   $enable_glare          = false,
   $collect_static_script = '/usr/share/openstack-dashboard/manage.py',
-  $metadata_dir          = '/var/cache/murano-dashboard',
+  $metadata_cache_dir    = undef,
   $max_file_size         = '5',
   $dashboard_debug_level = 'DEBUG',
   $client_debug_level    = 'ERROR',
+  $logging_handler       = undef,
   $sync_db               = true,
   # DEPRECATED PARAMETERS
   $api_url               = undef,

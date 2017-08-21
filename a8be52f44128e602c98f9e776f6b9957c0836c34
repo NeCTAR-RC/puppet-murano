@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1ae5cdf2_420c1843",
+        "filename": "manifests/dashboard.pp",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000077
+      },
+      "writtenOn": "2017-08-21T01:26:02Z",
+      "side": 1,
+      "message": "I don\u0027t think we need this any more. Please remove this chunk",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 1
+      },
+      "revId": "a8be52f44128e602c98f9e776f6b9957c0836c34",
+      "serverId": "f182a8af-62ca-4ceb-ab81-14f8fec9c6c5",
+      "unresolved": false
+    }
+  ]
+}

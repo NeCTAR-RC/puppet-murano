@@ -249,6 +249,10 @@
 #   in the murano config.
 #   Defaults to false.
 #
+# [*amqp_durable_queues]
+#   (optional) Whether to use durable queues in AMQP.
+#   Defaults to false.
+#
 # === Deprecated Parameters
 #
 # [*identity_uri*]
@@ -465,6 +469,7 @@ deprecated. Please use murano::default_transport_url instead.")
     rabbit_password         => $rabbit_os_password,
     rabbit_ha_queues        => $rabbit_ha_queues,
     rabbit_virtual_host     => $rabbit_os_virtual_host,
+    amqp_durable_queues     => $amqp_durable_queues,
   }
 
   oslo::messaging::default { 'murano_config':

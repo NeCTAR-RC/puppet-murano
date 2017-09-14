@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1ae5cdf2_57f5ab81",
+        "filename": "manifests/engine.pp",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000077
+      },
+      "writtenOn": "2017-09-14T01:07:54Z",
+      "side": 1,
+      "message": "spaces consistent",
+      "range": {
+        "startLine": 27,
+        "startChar": 10,
+        "endLine": 27,
+        "endChar": 11
+      },
+      "revId": "23faa10669eda756d5045086dc9ac3ec35a744ca",
+      "serverId": "f182a8af-62ca-4ceb-ab81-14f8fec9c6c5",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1ae5cdf2_97ef33b0",
+        "filename": "manifests/engine.pp",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000077
+      },
+      "writtenOn": "2017-09-14T01:07:54Z",
+      "side": 1,
+      "message": "should be engine_workers, but also allow the deprecated workers",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 27
+      },
+      "revId": "23faa10669eda756d5045086dc9ac3ec35a744ca",
+      "serverId": "f182a8af-62ca-4ceb-ab81-14f8fec9c6c5",
+      "unresolved": false
+    }
+  ]
+}

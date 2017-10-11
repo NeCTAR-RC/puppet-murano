@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8b7998f9_36c346b3",
+        "filename": "manifests/dashboard.pp",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1000077
+      },
+      "writtenOn": "2017-10-11T23:52:28Z",
+      "side": 1,
+      "message": "should probably just be  $collect_static_command",
+      "range": {
+        "startLine": 88,
+        "startChar": 19,
+        "endLine": 88,
+        "endChar": 69
+      },
+      "revId": "725f32e1724dd08ab62f1613186076f06a46e8a0",
+      "serverId": "f182a8af-62ca-4ceb-ab81-14f8fec9c6c5",
+      "unresolved": false
+    }
+  ]
+}

@@ -21,8 +21,15 @@ class murano::policy (
 
   validate_hash($policies)
 
+  exec { 'policy.json':
+    command => "echo '{}' > ${policy_path}",
+    creates => $policy_path,
+    path    => '/bin/',
+  }
+
   Openstacklib::Policy::Base {
     file_path => $policy_path,
+    require   => Exec['policy.json'],
   }
 
   create_resources('openstacklib::policy::base', $policies)
